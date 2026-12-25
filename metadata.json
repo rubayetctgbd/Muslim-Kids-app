@@ -1,0 +1,6 @@
+{
+  "name": "MUSLIM KIDS",
+  "description": "Authentic Quran and Sahih Hadith stories for children in Bangla and English with audio narration and interactive illustrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

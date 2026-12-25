@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6" />
+  <!-- Open Book Pages -->
+  <path d="M256 218 C215 190 156 192 122 212 L122 362 C158 342 215 344 256 372 Z" fill="#ffffff" />
+  <path d="M256 218 C297 190 356 192 390 212 L390 362 C354 342 297 344 256 372 Z" fill="#ecfdf5" />
+  <path d="M256 218 L256 372" stroke="#059669" stroke-width="6" stroke-linecap="round" />
+  <!-- Crescent & Star above book -->
+  <path d="M264 114 A42 42 0 1 0 296 178 A34 34 0 1 1 264 114 Z" fill="url(#gold)" />
+  <polygon points="300,126 306,138 319,140 309,149 312,162 300,155 288,162 291,149 281,140 294,138" fill="url(#gold)" />
+</svg>

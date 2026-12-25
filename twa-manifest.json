@@ -1,0 +1,41 @@
+{
+  "packageId": "com.muslimkids.app",
+  "host": "muslimkid.ai.studio",
+  "name": "MUSLIM KIDS",
+  "launcherName": "MUSLIM KIDS",
+  "display": "standalone",
+  "themeColor": "#059669",
+  "themeColorDark": "#0f172a",
+  "navigationColor": "#059669",
+  "navigationColorDark": "#0f172a",
+  "navigationDividerColor": "#059669",
+  "navigationDividerColorDark": "#0f172a",
+  "backgroundColor": "#059669",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://muslimkid.ai.studio/pwa-512x512.png",
+  "maskableIconUrl": "https://muslimkid.ai.studio/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "muslimkids"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://muslimkid.ai.studio/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "orientation": "portrait",
+  "fingerprints": []
+}
